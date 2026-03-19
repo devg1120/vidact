@@ -1,0 +1,5 @@
+node main.js  test.js
+
+node main.js  prog/test1.js
+node main.js  prog/test2.js
+

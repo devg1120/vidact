@@ -1,0 +1,8 @@
+{
+  "name": "package-esm",
+  "main": "main.js",
+  "type": "module",
+  "dependencies": {
+    "@babel/standalone": "^7.29.2"
+  }
+}

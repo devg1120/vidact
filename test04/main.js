@@ -67,8 +67,11 @@ const react_convert = (inputFilepath, outputFilepath) => {
 
 const  usage_exit = () => {
     console.error("Usage: ")
+    console.error("  dir  => dir ")
     console.error("       node main.js -d <input_dir>  <output_dir>")
+    console.error("  file => file ")
     console.error("       node main.js -f <input_file> <output_file")
+    console.error("  file => stdout ")
     console.error("       node main.js <input_file> ")
     process.exit(1);
 

@@ -1,5 +1,6 @@
-node main.js  test.js
+yarn
 
-node main.js  prog/test1.js
-node main.js  prog/test2.js
+
+
+node main.js  prog  prog_
 
